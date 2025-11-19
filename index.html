@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz Aniversário de Namoro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+
+</head>
+<body>
+
+    <div class="senha-container" id="senhaTela">
+        <h1>LAURA & JULIO</h1>
+        <h2>Digite a senha (data do nosso início ❤️)</h2>
+        <input type="password" id="senha" placeholder="ddmmaaaa" />
+        <button onclick="verificarSenha()">Entrar</button>
+        <p id="erro" style="color: #000; margin-top:10px;"></p>
+    </div>
+
+    <div id="conteudo">
+
+        <h1>Feliz Aniversário de Namoro, meu amor! 💕</h1>
+
+        <div class="tabs">
+            <button class="tablink" onclick="openAba(event, 'inicio')">Início</button>
+            <button class="tablink" onclick="openAba(event, 'nossahistoria')">Nossa História</button>
+            <button class="tablink" onclick="openAba(event, 'momentos')">Momentos</button>
+            <button class="tablink" onclick="openAba(event, 'mensagens')">Mensagens</button>
+        </div>
+
+        <!-- ABA: INÍCIO -->
+        <div id="inicio" class="aba" style="display:block;">
+            <div class="coracao-container">
+                <img class="p1" src="foto1.png" />
+                <img class="p2" src="foto2.jpeg" />
+                <img class="p3" src="foto5.jpeg" />
+                <img class="p4" src="foto8.jpeg" />
+                <img class="p5" src="foto6.jpeg" />
+                <img class="p6" src="foto4.jpeg" />
+                <img class="p7" src="foto7.jpeg" />
+                <img class="p8" src="foto3.jpeg" />
+                
+            </div>
+
+            <div class="mensagem">
+                Cada momento ao seu lado transforma tudo em algo mais leve e bonito. 💗
+            </div>
+        </div>
+
+        <!-- ABA: NOSSA HISTÓRIA -->
+        <div id="nossahistoria" class="aba">
+            <h2 style="color:#ff3e78;">Nossa História 💞</h2>
+            <p class="mensagem">
+                Dia 19/11/2025
+Cinco meses se passaram, e eu quero desde já relembrar o primeiro dia! O dia de um recomeço em que Deus tinha a missão de unir duas almas, 
+um sentimento, e lá no fundo uma certeza: se Ele realmente iria ganhar um casal ou perder um casal… e claro, Ele ganhou um casal! 
+Iluminado pela luz d’Ele.
+
+Se estamos juntos, saiba que o propósito de Deus está se cumprindo, e vai continuar até o dia em que eu te encontrar no altar, 
+ou até mesmo quando uma pessoinha estiver te chamando de papai pela casa! 
+Ver o casal que Ele uniu indo até a casa d’Ele orar… aí sim vai se cumprir um propósito mais que especial aos olhos d’Ele!
+
+Eu queria muito que você soubesse que eu agradeço pela sua vida. Todos os dias! 
+Você é muito importante na minha vida, o amor da minha vida. 
+Peço desculpas se em algum momento eu fiquei muito em cima, fazendo muitas perguntas. Mas é porque eu me importo demais com você.
+
+Quando a gente voltou a conversar, eu mudei muito! Você me ensinou muita coisa, e uma das principais foi como me sentir bem com quem 
+a gente ama. Sou grata por cada final de semana que passamos juntos, por cada “bom dia, amor” de todos os dias, por cada “eu te amo” 
+puro e sincero, olhando no fundo da alma.
+
+Quero que saiba que eu tenho muito orgulho do homem que você está se tornando a cada dia. 
+Você busca seus objetivos, persiste, por mais difícil que seja, e está sempre de cabeça erguida. 
+Eu te admiro, garoto. Obrigada por se preocupar comigo todos os dias, por fazer de tudo para me ver bem!
+
+Juntos vamos ajeitando tudo. Logo, logo não vamos mais precisar nos despedir aos domingos. 
+Quero te esperar todos os dias na nossa casa, com um bolinho, e com nossos filhos correndo por aí. 
+Quero que eles vejam o pai incrível que vão ter!
+
+Meu companheiro, meu amor, meu melhor amigo.
+Eu te amo muito, garoto. Obrigada por tudo. ❤️
+            </p>
+        </div>
+
+        <!-- ABA: MOMENTOS -->
+        <div id="momentos" class="aba">
+            <h2 style="color:#ff3e78;">Momentos Especiais 📸</h2>
+            <div class="galeria">
+                <img src="foto1.png" />
+                <img src="foto2.jpeg" />
+                <img src="foto5.jpeg" />
+                <img src="foto8.jpeg" />
+            </div>
+        </div>
+
+        <!-- ABA: MENSAGENS -->
+        <div id="mensagens" class="aba">
+            <h2 style="color:#ff3e78;">Mensagens Para Você 💌</h2>
+            <p class="mensagem">
+                Hoje completamos 5 meses, e eu só quero agradecer a Deus por nós. 
+                Ele uniu nossas vidas com um propósito lindo, e eu sinto isso todos os dias. 
+                Sou grata por cada momento ao seu lado, por cada cuidado, cada olhar e cada “eu te amo”. 
+                Tenho muito orgulho do homem que você está se tornando.
+
+                Eu te amo, garoto. Obrigada por tudo que você é na minha vida. ❤️
+            </p>
+            <video width="350" height="460" controls>
+            <source src="video1.mp4" type="video/mp4" />
+            </video>
+        </div>
+
+
+</body>
+</html>
